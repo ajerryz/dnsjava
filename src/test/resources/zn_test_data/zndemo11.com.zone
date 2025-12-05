@@ -1,0 +1,10 @@
+zndemo11.com.		86400	IN	SOA	ns1.testbdydns.cn. sa.dudns.com. 2018090232 3600 300 2592000 120
+zndemo11.com.		86400	IN	NS	ns1.testbdydns.cn.
+zndemo11.com.		86400	IN	NS	ns2.testbdydns.cn.
+demo1.zndemo11.com.	60	IN	CAA	0 issue "ca.example.com"
+demo2.zndemo11.com.	30	IN	SRV	0 10 8080 testview.zndemo11.com.
+demo3.zndemo11.com.	1	IN	NS	ns1.demo.com.
+mail.zndemo11.com.	60	IN	MX	10 mailhost.zndemo11.com.
+mailhost.zndemo11.com.	30	IN	AAAA	fe80:0:0:0:b8d6:6b96:79c4:52c3
+testview.zndemo11.com.	1	IN	A	1.1.1.1
+txt.zndemo11.com.	30	IN	TXT	"thisis" "text"

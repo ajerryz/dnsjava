@@ -18,6 +18,8 @@ import org.xbill.DNS.utils.base16;
 /**
  * A generic DNS resource record. The specific record types extend this class. A record contains a
  * name, type, class, ttl, and rdata.
+ * <br/><br/>
+ * 一个通用的DNS资源记录，具体的记录通过集成该类。一个记录包含:name,type,class,ttl, rdata
  *
  * @author Brian Wellington
  */
